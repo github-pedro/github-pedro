@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/fauno-dev-banner.png" alt="FAUNO × DEV — Pedro Paulo, Software Engineer. Code. Create. Evolve." width="100%" />
+<img src="./assets/dev-banner.png" alt="FAUNO × DEV — Pedro Paulo, Software Engineer. Code. Create. Evolve." width="100%" />
 
 # Olá, eu sou Pedro Paulo 👋
 
