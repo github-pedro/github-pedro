@@ -4,13 +4,15 @@
 
 # Olá, eu sou Pedro Paulo 👋
 
-**Software Developer · Full Stack · Creative Technology**
+**Software Developer · Full Stack · Creative Technology** · 📍 Brasília-DF
 
-Desenvolvo aplicações, soluções corporativas e produtos digitais, explorando a conexão entre **engenharia de software, criatividade e inteligência artificial**.
+Há mais de 7 anos desenvolvo aplicações, soluções corporativas e produtos digitais, explorando a conexão entre **engenharia de software, criatividade e inteligência artificial**. Hoje também levo isso a pequenos negócios com o **FORGE TECNO**, meu estúdio de soluções tecnológicas com IA.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-FAUNO%20%C3%97%20DEV-A3E635?style=for-the-badge&labelColor=07111C)](https://dev-pedro.lovable.app/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-dev--pedro.com-A3E635?style=for-the-badge&labelColor=07111C)](https://dev-pedro.com/)
+[![FORGE TECNO](https://img.shields.io/badge/FORGE%20TECNO-Est%C3%BAdio-45D9E8?style=for-the-badge&labelColor=07111C)](https://forge.dev-pedro.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-45D9E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=07111C)](https://www.linkedin.com/in/pedro-paulo-0921a11a2/)
 [![Instagram](https://img.shields.io/badge/Instagram-pedroca.dev-A3E635?style=for-the-badge&logo=instagram&logoColor=white&labelColor=07111C)](https://www.instagram.com/pedroca.dev/)
+[![E-mail](https://img.shields.io/badge/E--mail-contato%40dev--pedro.com-A3E635?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=07111C)](mailto:contato@dev-pedro.com)
 
 </div>
 
@@ -18,10 +20,11 @@ Desenvolvo aplicações, soluções corporativas e produtos digitais, explorando
 
 ### `> sobre_mim`
 
-- 💻 Desenvolvimento **front-end e back-end**, com foco em interfaces modernas e sistemas corporativos.
+- 💻 **7+ anos** de desenvolvimento **front-end e back-end**, com foco em interfaces modernas e sistemas corporativos.
 - 🧩 Experiência com **Angular, TypeScript, Java, Spring Boot** e integração de APIs.
-- 🌱 Interesse em **arquitetura de software, IA, automação e produtos SaaS**.
-- 🐾 Criador do universo **FAUNO AI**, onde natureza e tecnologia se encontram.
+- ⚡ À frente do **FORGE TECNO**: sites, automações e soluções com IA para pequenas empresas.
+- 🌱 Interesse em **arquitetura de software, IA, agentes, automação e produtos SaaS**.
+- 🐾 O **Fauno**, meu mascote, acompanha o portfólio onde natureza e tecnologia se encontram.
 
 ### `> tecnologias`
 
@@ -43,18 +46,19 @@ Desenvolvo aplicações, soluções corporativas e produtos digitais, explorando
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-**Ferramentas**
+**Ferramentas e IA**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
 ### `> projetos_em_destaque`
 
 | Projeto | Descrição | Estado |
 |---|---|---|
-| **[FAUNO × DEV](https://dev-pedro.lovable.app/)** | Portfólio com identidade própria, React, TypeScript e TanStack Start. | Publicado |
-| **[FAUNO AI](https://www.instagram.com/fauno.ai/)** | Universo criativo e experiências digitais com inteligência artificial. | Em desenvolvimento |
+| **[dev-pedro.com](https://dev-pedro.com/)** | Portfólio com identidade própria e o mascote Fauno, em React e TypeScript. | Publicado · em reformulação |
+| **[FORGE TECNO](https://forge.dev-pedro.com/)** | Estúdio de soluções tecnológicas com IA para pequenos negócios: sites, automações e conteúdo. | Publicado |
 | **StayHub** | Projeto SaaS para gestão de hospedagens, propriedades e equipes. | Em desenvolvimento |
 
 ### `> atividade_no_github`
@@ -75,6 +79,6 @@ Desenvolvo aplicações, soluções corporativas e produtos digitais, explorando
 
 ### `Code. Create. Evolve.`
 
-**FAUNO × DEV** · [Portfólio](https://dev-pedro.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/pedro-paulo-0921a11a2/) · [FAUNO AI](https://www.instagram.com/fauno.ai/)
+[Portfólio](https://dev-pedro.com/) · [FORGE TECNO](https://forge.dev-pedro.com/) · [LinkedIn](https://www.linkedin.com/in/pedro-paulo-0921a11a2/) · [Instagram FORGE](https://www.instagram.com/forge.tecno/) · [contato@dev-pedro.com](mailto:contato@dev-pedro.com)
 
 </div>
